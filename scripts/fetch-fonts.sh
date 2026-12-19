@@ -40,18 +40,18 @@ fetch() {
 }
 
 mkdir -p "$dest"
-fetch saira 5.3.0 \
-	"sha512-C1rm7n1OuEx4Se/SAB/5EeUuCviGFFnYTr5vxuQQm2YIOfgbQWx/P6qqhdXlVCBRm/1UzNWCtDK5jNbVmO6W2w==" \
+fetch saira 5.3.1 \
+	"sha512-bryeUeS7jdNZqt70K0DuigSiZorfhnBtpCdR0gAgBlf1eOYUYwGA3gJVpQHoKRXj/rwv5KWKrlDU+r7YmNcOng==" \
 	OFL-Saira.txt \
 	saira-latin-standard-normal.woff2 saira-latin-ext-standard-normal.woff2
-fetch atkinson-hyperlegible-next 5.3.0 \
-	"sha512-UnLzNUy1RWoLDfydAatP4NaRm99X/WbQEph7q/PymJnCFIOOwKOx3pBmp5ys8trO0dM+CKGuJgeZP9fAR4mQpA==" \
+fetch atkinson-hyperlegible-next 5.3.1 \
+	"sha512-5WrRLGrLfPmNgLWayN2e5PF7VUk6UE9D1FhQ0QVWZJ4vvCyet5+4n0egqBYTtituEr6JGl/L3DUk2Rd11sl3uA==" \
 	OFL-AtkinsonHyperlegibleNext.txt \
 	atkinson-hyperlegible-next-latin-wght-normal.woff2 atkinson-hyperlegible-next-latin-ext-wght-normal.woff2 \
 	atkinson-hyperlegible-next-latin-wght-italic.woff2
 # No page sets Mono in italic, so its italic file is not shipped.
-fetch atkinson-hyperlegible-mono 5.3.0 \
-	"sha512-0IbthhO18EEpLe69h+cmrsxCkl4yk80gMk+fAN3+9M5zQvoR1JlkzoJRR6U9/UXLYpVBGEXu+Md2LO8TIp30dw==" \
+fetch atkinson-hyperlegible-mono 5.3.1 \
+	"sha512-IH4JIbT3nCSfE59JmTNwR4WEixnvHmPDAWSO3v9hnamV4dn96418CjW1Y9YpaoqOH+TWZvbxxkaFflgfNlncCQ==" \
 	OFL-AtkinsonHyperlegibleMono.txt \
 	atkinson-hyperlegible-mono-latin-wght-normal.woff2 atkinson-hyperlegible-mono-latin-ext-wght-normal.woff2
 echo "The fonts are in $dest"
